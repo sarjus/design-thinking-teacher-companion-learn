@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Download original activity sheets and browse worked classroom examples for all 13 chapters of Design Thinking and Product Development.">
+  <meta name="theme-color" content="#ffffff">
+  <title>Teacher Companion | Design Thinking &amp; Product Development</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="learn.css">
+  <script src="resources.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#library">Skip to activity library</a>
+  <header class="top navbar-inverse" id="top">
+    <div class="shell top-inner">
+      <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"></span><span>Design Thinking<span class="brand-sub">Teacher Companion</span></span></a>
+      <nav aria-label="Main navigation">
+        <ul class="navbar-nav">
+          <li><a href="#library">Activity library</a></li>
+          <li><a href="#teaching">Teaching guide</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="hero" id="head" aria-labelledby="hero-heading">
+      <div class="banner-content shell">
+      <div class="hero-copy">
+        <p class="eyebrow">Textbook companion</p>
+        <h1 id="hero-heading">Design Thinking &amp; Product Development</h1>
+        <p class="hero-description">Download the textbook’s activity sheets and see how to complete each one with a worked classroom example.</p>
+        <a class="button primary" href="#library">Browse activities</a>
+      </div>
+      <figure class="hero-photo">
+        <img src="workshop.png" alt="Students arranging sticky notes beside a sketchbook and cardboard prototype" width="1536" height="1024">
+      </figure>
+      </div>
+    </section>
+    <section class="library" id="library" aria-labelledby="library-heading">
+      <div class="shell">
+        <div class="library-intro">
+          <div>
+            <h2 id="library-heading">Activity library</h2>
+            <p>13 chapters · 130 activity sheets · 130 worked examples</p>
+          </div>
+          <a class="button outline download" href="downloads/all-activity-sheets.pdf" download>Download all blank sheets <span class="filetype">PDF</span></a>
+        </div>
+        <div class="library-grid">
+          <aside class="sidebar" aria-labelledby="chapters-heading">
+            <h3 id="chapters-heading">Chapters</h3>
+            <div id="chapter-links" class="chapter-links"></div>
+            <label class="mobile-chapter" for="chapter-select">Jump to a chapter</label>
+            <select id="chapter-select" class="chapter-select"></select>
+          </aside>
+          <div class="catalog">
+            <form id="search-form" class="search" role="search">
+              <label class="sr-only" for="query">Search all chapters and activities</label>
+              <span class="search-icon" aria-hidden="true"></span>
+              <input type="search" id="query" autocomplete="off" placeholder="Search activities or chapters">
+              <button class="clear-search" id="clear-search" type="button" hidden>Clear</button>
+            </form>
+            <div id="view"></div>
+            <p class="sr-only" id="results-status" role="status"></p>
+            <noscript><p>Enable JavaScript to browse individual activities and worked examples. You can still download all the blank activity sheets above.</p></noscript>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="teaching shell" id="teaching" aria-labelledby="teaching-heading">
+      <h2 id="teaching-heading">Using the sheets in class</h2>
+      <ol class="teaching-steps">
+        <li class="featured-box">
+          <span class="step-number" aria-hidden="true">1</span>
+          <div class="text"><h3>Print the blank sheet</h3><p>Download one activity or a chapter pack. Each PDF keeps the textbook’s layout and page number.</p></div>
+        </li>
+        <li class="featured-box">
+          <span class="step-number" aria-hidden="true">2</span>
+          <div class="text"><h3>Walk through the example</h3><p>Show how a fictional team filled in the main fields, recorded its evidence, and made decisions.</p></div>
+        </li>
+        <li class="featured-box">
+          <span class="step-number" aria-hidden="true">3</span>
+          <div class="text"><h3>Have students try it</h3><p>Ask teams to use evidence from their own projects and follow the textbook’s guidance on permissions and testing.</p></div>
+        </li>
+      </ol>
+    </section>
+  </main>
+  <footer class="footer footer2">
+    <div class="shell footer-content">
+      <div><strong>Design Thinking and Product Development</strong><span>An Experiential Learning Approach · Sarju S., Prem Sankar Chakkingal and Arun JS</span></div>
+      <p>Learn template by <a href="https://www.webthemez.com/">WebThemez</a> · <a href="https://creativecommons.org/licenses/by/3.0/">CC BY 3.0</a> · Adapted for this textbook</p>
+    </div>
+  </footer>
+</body>
+</html>

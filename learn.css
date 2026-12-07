@@ -1,0 +1,141 @@
+/*!
+ * Selected Learn template styles adapted for the teacher companion.
+ * Original template: WebThemez, https://www.webthemez.com/
+ * Source: https://github.com/learning-zone/website-templates/tree/master/learn-educational-free-responsive-web-template
+ * License: Creative Commons Attribution 3.0, https://creativecommons.org/licenses/by/3.0/
+ */
+:root {
+  --paper: #f8f5f8;
+  --white: #ffffff;
+  --ink: #281e29;
+  --muted: #604f60;
+  --accent: #b6124a;
+  --accent-dark: #8b103b;
+  --tint: #f8e6ee;
+  --line: #e4dce4;
+  --plum: #281831;
+}
+
+body { background: var(--white); }
+h1, h2, .chapter-header h3 {
+  font-family: "Segoe UI", system-ui, sans-serif;
+  font-weight: 750;
+  letter-spacing: -.045em;
+}
+a:focus-visible, button:focus-visible, input:focus-visible,
+select:focus-visible, summary:focus-visible, h3:focus-visible {
+  outline-color: var(--accent);
+}
+
+/* White navigation and berry active treatment from Learn. */
+.navbar-inverse { background: #fff; border: 0; }
+.navbar-inverse .navbar-nav {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+.navbar-inverse .navbar-nav a {
+  display: block;
+  padding: .62rem .82rem;
+  color: var(--muted);
+  font-weight: 750;
+  border-radius: 5px;
+}
+.navbar-inverse .navbar-nav a:hover,
+.navbar-inverse .navbar-nav a:focus-visible { color: var(--accent-dark); background: var(--tint); }
+.navbar-inverse .navbar-nav li:first-child a { background: var(--accent); color: #fff; }
+.navbar-inverse .navbar-nav li:first-child a:hover { background: var(--accent-dark); }
+
+/* Learn's full-width, photo-backed banner with a static headline. */
+#head {
+  display: block;
+  position: relative;
+  isolation: isolate;
+  min-height: 0;
+  padding: 0;
+  color: white;
+  background: var(--plum);
+  border-block: 2px solid var(--accent);
+}
+.banner-content {
+  display: flex;
+  align-items: center;
+  min-height: clamp(24rem, 34vw, 31rem);
+  padding-block: 3rem;
+}
+.hero-copy { position: relative; z-index: 1; max-width: 47rem; }
+.hero-copy h1 { max-width: 15ch; font-size: clamp(2.45rem, 4.65vw, 4.7rem); line-height: 1.01; }
+.hero-copy .eyebrow { color: #ffb5cd; }
+.hero-description { color: #fff0f6; max-width: 45ch; }
+#head .primary { padding-inline: 1.25rem; }
+#head .primary:focus-visible { outline-color: #fff; }
+#head .hero-photo {
+  position: absolute;
+  border-radius: 0;
+  inset: 0 0 0 37%;
+  aspect-ratio: auto;
+  background: var(--plum);
+}
+#head .hero-photo img { object-position: center; }
+#head .hero-photo::after {
+  position: absolute;
+  inset: 0;
+  content: "";
+  background: linear-gradient(90deg, #281831 0%, #281831ec 14%, #28183180 43%, #28183120 100%);
+}
+
+.library { background: #fcfafc; }
+.sidebar, .example-content { background: #f8f5f8; }
+.example-content { border-left-color: var(--accent); }
+.example summary::before { border-color: #c883a0; }
+
+.teaching .teaching-steps {
+  list-style: none;
+  padding-left: 0;
+  gap: 1rem;
+  margin-top: 1.2rem;
+}
+.featured-box {
+  display: grid;
+  grid-template-columns: 2rem 1fr;
+  align-content: start;
+  gap: .85rem;
+  padding: 1.15rem;
+  border: solid 1px var(--line);
+  border-radius: 8px;
+}
+.featured-box h3 { margin: .05rem 0 .3rem; font-size: 1.02rem; color: var(--ink); }
+.step-number {
+  width: 2rem;
+  height: 2rem;
+  display: grid;
+  place-items: center;
+  border: solid 2px var(--accent);
+  border-radius: 50%;
+  color: var(--accent-dark);
+  font-weight: 750;
+}
+
+.footer2 { background: #26202b; color: #e5dbe5; border-top: 3px solid var(--accent); }
+.footer2 strong { color: white; }
+.footer2 a { text-decoration: underline; text-underline-offset: .18em; }
+.footer2 a:hover { color: white; }
+.footer-content { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+
+@media (max-width: 660px) {
+  .navbar-inverse .navbar-nav a { padding-inline: .52rem; }
+  .banner-content { min-height: 22rem; padding-block: 2.35rem; }
+  #head .hero-photo { inset: 0; }
+  #head .hero-photo::after {
+    background: linear-gradient(90deg, #281831f5, #281831c9 57%, #28183174), linear-gradient(0deg, #28183145, transparent);
+  }
+  .footer-content { display: grid; }
+}
+@media print {
+  #head { display: none; }
+  .footer2 { background: white; color: black; }
+  .footer2 strong { color: black; }
+}
